@@ -421,6 +421,8 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[LunchMoney](https://github.com/akutishevsky/lunchmoney-mcp)** - MCP server for LunchMoney personal finance and budgeting tool.
 - **[Local History MCP](https://github.com/xxczaki/local-history-mcp)** – MCP server for accessing VS Code/Cursor's Local History.
 - **[🧲 Magg 🧲](https://github.com/sitbon/magg)** - A meta-MCP server that acts as a universal hub, allowing LLMs to autonomously discover, install, and orchestrate multiple MCP servers - essentially giving AI assistants the power to extend their own capabilities on-demand.
+- **[Memecoin API MCP Server](https://github.com/blixtrade/memecoin-mcp-server)** - Read-only hosted (`https://api.memecoinapi.com/mcp`) and stdio MCP server with 101 Solana (pump.fun, LetsBonk, Bags, Meteora) and 75+ chain memecoin tools: launches, bonding curves, holders, bubble maps, safety scores, and wallet PnL.
+- **[pump.fun MCP Server](https://github.com/blixtrade/pump-fun-mcp)** - Zero-key MCP server for pump.fun and Solana memecoin research: token info, rug checks, top holders, screeners, and whale trades.
 - **[Make](https://github.com/integromat/make-mcp-server)** - Turn your Make scenarios into callable tools for AI assistants.
 - **[Maven](https://github.com/Bigsy/maven-mcp-server)** - Tools to query latest Maven dependency information
 - **[Maven Tools](https://github.com/arvindand/maven-tools-mcp)** - Enhanced Maven Central integration with intelligent caching, bulk operations, and version classification
